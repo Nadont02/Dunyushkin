@@ -71,10 +71,28 @@ namespace Program {
             //int summ = (a + b + c + d) * 3;
             //Console.WriteLine(summ);
 
-            int a = Convert.ToInt32(Console.ReadLine());
-            int b = Convert.ToInt32(Console.ReadLine());
-            Console.WriteLine(3 * Math.Pow((a + b), 3) + 275 * Math.Pow((b), 2) - 127 * a - 41);
-            221312
-        }   
+            //int a = Convert.ToInt32(Console.ReadLine());
+            //int b = Convert.ToInt32(Console.ReadLine());
+            //Console.WriteLine(3 * Math.Pow((a + b), 3) + 275 * Math.Pow((b), 2) - 127 * a - 41);
+
+            //Console.Write("Введите имя: ");
+            //string? name = Console.ReadLine();
+            //Console.Write("Введите возраст: ");
+            //int age = Convert.ToInt32(Console.ReadLine());
+            //Console.WriteLine($"Привет, {name}");
+            //Console.Write($"Тебе через год {age+1}");
+
+            //Console.Write("Введите имя: ");
+            //string name = Console.ReadLine();
+            //Console.Write("Введите возраст: ");
+            //int age = Convert.ToInt32(Console.ReadLine());
+            //Console.Write("Введите город: ");
+            //string city = Console.ReadLine();
+            //Console.Write($"Привет, {name}! Тебе {age} лет и ты живёшь в городе {city}.");
+
+            //Console.Write("Градусы цельсия:");
+            //int cel = Convert.ToInt32(Console.ReadLine());
+            //Console.WriteLine($"Градусы фаренгейта: {(cel*1.8)+32}");
+        }
     }
 }
