@@ -18,20 +18,62 @@ namespace Program {
             //int number = 250;
             //byte number2 = (byte)(number + 10);
             //Console.WriteLine(number2);
-            bool alive = true;
-            bool isDead = false;
+            //bool alive = true;
+            //bool isDead = false;
 
-            double iDouble = 4.5;
-            float iFloat = 4.3F;
-            decimal iDecimal = 3.4m;
+            //double iDouble = 4.5;
+            //float iFloat = 4.3F;
+            //decimal iDecimal = 3.4m;
 
-            object fdf = 4;
-            var name = "Dfs";
+            //object fdf = 4;
+            //var name = "Dfs";
 
-            char symbol = 'd';
-            System.Int32 n;
-            Console.WriteLine(int.MinValue);
+            //char symbol = 'd';
+            //System.Int32 n;
+            //Console.WriteLine(int.MinValue);
 
-        }
+
+
+            //Console.Write("Введите имя: ");
+            //string? name = Console.ReadLine();
+            //Console.Write("Введите возраст: ");
+            //int age = Convert.ToInt32(Console.ReadLine());
+            //Console.WriteLine($"Привет, {name}");
+            //Console.Write($"Тебе через год {age+1}");
+
+            //Console.Write("Любимая игра/кино/аниме:");
+            //string? g = Console.ReadLine();
+            //Console.Write("Любимая цифра:");
+            //int с = Convert.ToInt32(Console.ReadLine());
+            //Console.Write("Значение числа пи:");
+            //double pi = Math.PI;
+            //Console.WriteLine(pi);
+            //Console.Write("Любимая буква:");
+            //string? b = Console.ReadLine();
+
+
+
+            //Console.WriteLine("I need more power! ");
+            //Console.WriteLine("I need more power! ");
+            //Console.WriteLine("I need more power! ");
+            //Console.WriteLine("I need more power! ");
+
+            //Console.WriteLine("\"Hello There \"");
+
+            //Console.Write("Моник:");
+            //int a = Convert.ToInt32(Console.ReadLine());
+            //Console.Write("Мышь:");
+            //int b = Convert.ToInt32(Console.ReadLine());
+            //Console.Write("Жаба клава:");
+            //int c = Convert.ToInt32(Console.ReadLine());
+            //Console.Write("СИС:");
+            //int d = Convert.ToInt32(Console.ReadLine());
+            //int summ = (a + b + c + d) * 3;
+            //Console.WriteLine(summ);
+
+            int a = Convert.ToInt32(Console.ReadLine());
+            int b = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine(3 * Math.Pow((a + b), 3) + 275 * Math.Pow((b), 2) - 127 * a - 41);
+        }   
     }
 }
