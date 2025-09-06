@@ -74,6 +74,7 @@ namespace Program {
             int a = Convert.ToInt32(Console.ReadLine());
             int b = Convert.ToInt32(Console.ReadLine());
             Console.WriteLine(3 * Math.Pow((a + b), 3) + 275 * Math.Pow((b), 2) - 127 * a - 41);
+            221312
         }   
     }
 }
