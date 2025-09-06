@@ -31,6 +31,7 @@ namespace Program {
             char symbol = 'd';
             System.Int32 n;
             Console.WriteLine(int.MinValue);
+
         }
     }
 }
